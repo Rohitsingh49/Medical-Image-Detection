@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pyo
+*.pyd
+
+# Virtual Environment
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables & Secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Database Files (do NOT push)
+*.db
+*.sqlite
+*.sqlite3
+medical_ai.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Cache & Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Project specific (uploads, temp files)
+uploads/
+temp/
+.cache/
+*.tmp
+
+# IDE Python stuff
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
